@@ -8,7 +8,7 @@ export default function HomeScreen() {
 
   return (
     <View style={styles.container}>
-      <AppHeader title="MyExpoApp" />
+      <AppHeader title="HawxApp" />
 
       <View style={styles.centerContent}>
         <AppButton
@@ -22,7 +22,7 @@ export default function HomeScreen() {
           onPress={() => router.replace('/(auth)/login')}
         />
 
-        
+        {/* Currency & Quotes Row */}
         <View style={styles.row}>
           <View style={styles.halfButton}>
             <AppButton
@@ -37,6 +37,13 @@ export default function HomeScreen() {
               onPress={() => router.push('/(tabs)/quotes')}
             />
           </View>
+        </View>
+
+        <View style={styles.notificationBtn}>
+          <AppButton
+            title="Notifications"
+            onPress={() => router.push('/(tabs)/notification')}
+          />
         </View>
       </View>
     </View>
@@ -59,5 +66,8 @@ const styles = StyleSheet.create({
   halfButton: {
     flex: 1,
     marginHorizontal: 4,
+  },
+  notificationBtn: {
+    marginTop: 16,
   },
 });

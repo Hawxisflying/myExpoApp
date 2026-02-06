@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593077703623",
+    "project_id": "myexpoapp-cbde4",
+    "storage_bucket": "myexpoapp-cbde4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593077703623:android:839d04cbd05043a092bfe2",
+        "android_client_info": {
+          "package_name": "com.tech.MyExpoApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCrtH73RJjMtB86XSbRCjPfk3qH4Ac2TI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
